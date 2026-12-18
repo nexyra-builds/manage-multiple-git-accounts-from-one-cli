@@ -12,6 +12,13 @@ Publisher: Nexyra
 
 `GIT` · `SSH` · `LINUX` · `DEVELOPER TOOLING`
 
+### `setup-multiple-accounts.py`
+Use this script for the initial setup of multiple GitHub accounts on a single workstation. It generates independent SSH keys, configures automatic repository-owner routing and assigns the correct commit identity to each account.
+
+### `add-github-account.py`
+Use this script after the initial setup whenever you need to add another GitHub account. It creates a new isolated identity and extends the existing configuration without modifying or removing previously configured accounts.
+
+
 ---
 
 Managing multiple GitHub accounts should not require switching credentials or changing your commit email every time you change repositories. Configure Git once, then clone, fetch, pull and push using ordinary repository URLs.
